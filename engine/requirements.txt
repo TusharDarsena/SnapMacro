@@ -1,0 +1,24 @@
+# Core
+pynput>=1.7.6
+Pillow>=10.0.0
+python-dotenv>=1.0.0
+
+# macOS Accessibility API — install manually on macOS ONLY:
+# pip install pyobjc-core pyobjc-framework-ApplicationServices pyobjc-framework-Quartz AppKit
+
+# Linux Accessibility API — NOT pip-installable, install via apt:
+# sudo apt install python3-pyatspi xdotool wmctrl
+
+# OCR fallback
+pytesseract>=0.3.10
+# System dep: sudo apt install tesseract-ocr
+
+# VLM providers — install only what you need based on VLM_PROVIDER
+# anthropic (default):
+anthropic>=0.20.0
+# openai:
+openai>=1.0.0
+# gemini:
+google-generativeai>=0.5.0
+# ollama: no pip package needed — uses requests (already a transitive dep)
+requests>=2.31.0
